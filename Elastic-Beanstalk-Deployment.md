@@ -8,7 +8,7 @@ To deploy into Elastic beanstalk
 * Copy the portal\aws_local_settings_template.py and fill in your details - upload it to root of an S3 Bucket as local_settings.py
 * Ensure Elastic Beanstalk has access to the bucket
     * This is done via the IAM Role for the EB cluster - it is recommended to create an role for each environment to avoid leaking configuration information
-* Run ``eb setenv CONFIG_BUCKET=YOUR_BUCKET_NAME``
+* Run ``eb setenv CONFIG_BUCKET=YOUR_BUCKET_NAME SUPER_USER_NAME='YOUR_USERNAME' SUPER_USER_PASSWORD='YOUR_PASSWORD' SUPER_USER_EMAIL="YOUR_EMAIL"``
 * Subsequently run ``eb deploy``
 * Edit instances and add RDS security group to instances
 
