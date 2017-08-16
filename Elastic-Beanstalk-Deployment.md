@@ -9,7 +9,7 @@ To deploy into Elastic beanstalk
 * Ensure Elastic Beanstalk has access to the bucket
     * This is does via the IAM Role for the EB cluster - it is recommended to create an role for each environment to avoid leaking configuration information
 * Run ``eb setenv CONFIG_BUCKET=YOUR_BUCKET_NAME``
-* Subsequently run ``eb deploy`
+* Subsequently run ``eb deploy``
 * Edit instances and add RDS security group to instances
 
 ## To run manage.py interactively
