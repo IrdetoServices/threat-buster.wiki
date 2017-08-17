@@ -15,7 +15,11 @@ To deploy into Elastic beanstalk
 # Static Files from S3
 This is an optimisation - by default EB serves static files from the instance. You can also move them to S3 by configuring DJANGO-Storages
 
-Create a S3 bucket to hold the static content
+* Create a S3 bucket to hold the static content
+* Make it publicly accessible
+* Create an IAM user that can manage the bucket (put/get/list)
+* Add details to local_settings file
+
 
 
 ## To run manage.py interactively
