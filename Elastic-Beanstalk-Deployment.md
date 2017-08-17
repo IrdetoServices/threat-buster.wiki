@@ -12,6 +12,12 @@ To deploy into Elastic beanstalk
 * Subsequently run ``eb deploy``
 * Edit instances and add RDS security group to instances
 
+# Static Files from S3
+This is an optimisation - by default EB serves static files from the instance. You can also move them to S3 by configuring DJANGO-Storages
+
+Create a S3 bucket to hold the static content
+
+
 ## To run manage.py interactively
 ```
 eb ssh
